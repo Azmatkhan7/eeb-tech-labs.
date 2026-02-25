@@ -1,1 +1,1 @@
-# eeb-tech-labs.
+# web-tech-labs.
